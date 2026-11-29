@@ -13,7 +13,19 @@
       <form method="post">
         {% csrf_token %}
 
-        {% bootstrap_field form.contenu %}
+        <div class="mb-3">
+        <label for="{{ form.contenu.id_for_label }}" class="form-label fw-bold">
+            Votre commentaire
+        </label>
+
+        {{ form.contenu }}
+
+        {% if form.contenu.errors %}
+            <div class="text-danger small">
+                {{ form.contenu.errors }}
+            </div>
+        {% endif %}
+    </div>
 
         <div class="d-flex justify-content-between mt-4">
           <a href="{{ object.article.get_absolute_url }}" class="btn btn-secondary">
