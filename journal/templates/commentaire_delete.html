@@ -3,16 +3,18 @@
 {% block title %}Supprimer commentaire{% endblock %}
 
 {% block content %}
-<div class="container mt-5" style="max-width:600px;">
+<div class="container py-5" style="max-width:600px;">
   
   <div class="card shadow border-0 text-center">
-    <div class="card-body">
-
-      <h3 class="fw-bold text-danger mb-3">Supprimer ce commentaire ?</h3>
-
+    <div class="card-body p-4">
+      <i class="bi bi-exclamation-triangle text-danger fs-1"></i>
       <p class="text-muted">
-        "{{ object.contenu }}"
+          Êtes-vous sûr de vouloir supprimer ce commentaire ?
       </p>
+
+      <div class="bg-light rounded p-3 mb-4">
+          "{{ object.contenu }}"
+      </div>
 
       <form method="post">
         {% csrf_token %}
