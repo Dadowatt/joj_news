@@ -86,3 +86,15 @@
 .instagram { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);}
 .tiktok { background: #222; }
 .youtube { background: #ff0000; }
+
+.btn-deconnexion {
+    background-color: #800020;
+    color: white;
+    border: 1px solid #800020;
+}
+
+.btn-deconnexion:hover {
+    background-color: #590016;
+    color: white;
+    border-color: #590016;
+}

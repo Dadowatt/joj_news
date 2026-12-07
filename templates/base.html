@@ -33,12 +33,14 @@
                 {% if user.is_authenticated %}
                     <form method="post" action="{% url 'logout' %}">
                     {% csrf_token %}
-                        <button type="submit" class="btn btn-danger ms-2">
-                            Déconnexion
-                        </button>
+                      <button type="submit" class="btn btn-deconnexion ms-2">
+                        Déconnexion
+                    </button>
                     </form>
                     <a href="#" class="text-white text-decoration-none small"><i class="bi bi-person-circle"></i> {{ user.username }}</a>
-                    <a href="{% url 'home' %}" class="btn btn-sm btn-outline-light">Quitter</a>
+                    {% if request.resolver_match.url_name == 'article_detail' %}
+                        <a href="{% url 'home' %}" class="btn btn-sm btn-outline-light">Quitter</a>
+                    {% endif %}
                 {% else %}
                     <a href="{% url 'connexion' %}" class="text-white rounded-pill btn btn-success py-1 px-3 fw-bold text-decoration-none small">Connexion</a>
                 {% endif %}
