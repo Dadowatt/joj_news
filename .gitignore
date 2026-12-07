@@ -1,7 +1,23 @@
+# Variables d'environnement
 .env
+
+# Fichiers Python
 __pycache__/
-db.sqlite3
 *.pyc
+
+# Environnements virtuels
 env/
+venv/
 .venv/
+
+# Base de données locale
+db.sqlite3
+
+# Fichiers statiques collectés
+staticfiles/
+
+# Fichiers médias
 media/
+
+# Sauvegarde de données
+data.json
